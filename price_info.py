@@ -10,7 +10,10 @@ def total_cost_shopping():
         if key in quantity_list:
             # complete the implementation below:
 
+            total_cost +=price_list[key]*quantity_list[key]
     print("total cost = ", total_cost)
+    return total_cost
+
 
 
 def cost_of_fruits(fruit, quantity):
